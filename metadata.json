@@ -1,0 +1,9 @@
+{
+  "name": "FamigoMart - Luxury Furniture Outlet",
+  "description": "Premium furniture direct from manufacturers. Pay 40% less than major retailers at our Cornwall warehouse outlet.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
